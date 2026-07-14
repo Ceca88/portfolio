@@ -1,0 +1,187 @@
+/*      DESKTOP     */
+
+@media screen and (min-width: 993px) {
+    .omotac {
+        max-width: 1200px; 
+        width: 85%;
+    }
+    h2 {
+        font-size: 36px;
+        margin-bottom: 35px;
+    }
+    h3 {
+        font-size: 24px;
+    }
+
+    /*     ABOUT       */
+    #about .omotac {
+        gap: 50px;
+    }
+    .sadrzaj p {
+        font-size: 23px;
+        line-height: 1.6;
+    }
+
+    /*    EDUCATION      */
+    .education-kartice, 
+    .skills-grid {
+        gap: 30px; 
+    }
+
+    /*    PROJECTS    */
+    .projects-grid {
+        gap: 40px; 
+    }
+
+    /*     CONTACT    */
+    .contact-sadrzaj {
+        gap: 70px; 
+    }
+}
+
+
+
+
+
+/*    TABLET    */
+
+@media screen and (max-width: 992px){
+    .omotac{
+        width:90%;
+    }
+    #header {
+        position: relative;
+        top: auto;
+    }
+
+    
+    /*  ABOUT  */
+    .kartice{
+        flex-wrap: wrap;
+        gap:15px;
+    }
+    .kartica{
+        width:48%;
+        padding:15px;
+    }
+    .kartica:nth-child(3){
+        width:100%;
+    }
+
+    /*   EDUCATION    */
+    .education-kartice {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .edu-kartica:nth-child(3){
+        grid-column: span 2;
+    }
+
+    /*    SKILLS    */
+    .skills-grid{
+        grid-template-columns: repeat(2,1fr);
+        grid-template-areas: none;
+    }
+    .skills-card:nth-child(1),
+    .skills-card:nth-child(2),
+    .skills-card:nth-child(3),
+    .skills-card:nth-child(4),
+    .skills-card:nth-child(5){
+        grid-area: auto; 
+    }
+    .skills-card:nth-child(5){
+        grid-column: span 2;
+    }
+
+    /*    PROJECTS   */
+    .projects-grid{
+        gap: 15px;
+    }
+
+    /*   CONTACT   */
+    .contact-sadrzaj{
+        gap:15px;
+    }
+    #header .omotac {
+        flex-wrap: wrap;
+    }
+
+    #header .navbar-collapse {
+        flex-basis: 100%;
+        padding-top:15px;
+        padding-bottom:10px;
+    }
+    #header .navbar-nav .nav-item:last-child {
+        width: 100%;
+        display: flex;
+        justify-content: start;
+        margin-left: 0;
+    }
+}
+
+/*       MOBILNI      */
+
+@media screen and (max-width: 576px){
+    .omotac{
+        width:92%;
+    }
+    /*   HEADER   */
+    .d-flex-sb{
+        flex-direction: column;
+        gap:15px;
+    }
+
+    /*   ABOUT   */
+    #about .omotac{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    #about .sadrzaj{
+        width: 100%;
+    }
+    .kartice{
+        flex-direction:column;
+        gap:15px;
+    }
+    .kartica{
+        width:100%;
+    }
+    #slika{
+        width:80%;
+        margin-top:30px;
+    }
+
+    /*    EDUCATION    */
+    #education .education-kartice,
+    #skills .skills-grid,
+    .projects-grid{
+        grid-template-columns: 1fr;
+    }
+    #skills .skills-grid {
+        grid-template-areas: none;
+    }
+    #education .edu-kartica:nth-child(3),
+    #skills .skills-card:nth-child(1),
+    #skills .skills-card:nth-child(2),
+    #skills .skills-card:nth-child(3),
+    #skills .skills-card:nth-child(4),
+    #skills .skills-card:nth-child(5) {
+        grid-column: auto;
+        grid-area: auto;
+    }
+
+    /*    CONTACT    */
+    #contact .contact-sadrzaj{
+        grid-template-columns: 1fr;
+        gap:35px;
+    }
+}
+
+
+
+
+
+
+
+
